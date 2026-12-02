@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: `${SITE_CONFIG.name} | ${SITE_CONFIG.role}`,
   description:
-    "Systems & Backend Software Engineer specialized in high-throughput asynchronous backend systems, low-latency API architectures, and concurrent data pipelines. Founding Software Engineer at GarageBy Technologies (STPI / MeitY Pre-Incubated).",
+    "Systems & Backend Software Engineer specialized in high-throughput asynchronous backend systems, low-latency API architectures, and concurrent data pipelines. Founding Software Engineer at GarageBy Technologies.",
   keywords: [
     "Systems Software Engineer",
     "Backend Software Engineer",

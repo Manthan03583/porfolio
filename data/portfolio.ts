@@ -24,14 +24,14 @@ export const SITE_CONFIG = {
   github: "https://github.com/Manthan03583",
   linkedin: "https://www.linkedin.com/in/manthanmoharana",
   resumePath: "/resume.html",
-  badge: "Founding Software Engineer · GarageBy Technologies (STPI / MeitY Pre-Incubated)",
+  badge: "Founding Software Engineer · GarageBy Technologies",
 } as const;
 
 export const HERO_COPY = {
   headlinePrefix: "Manthan Moharana",
   headlineAccent: "Systems & Backend Software Engineer",
   summary:
-    "Specialized in building high-throughput asynchronous backend systems, low-latency API architectures, and concurrent data pipelines. Currently architecting secure, zero-egress edge telemetry software frameworks as the Founding Software Engineer at GarageBy Technologies (STPI / MeitY Pre-Incubated).",
+    "Specialized in building high-throughput asynchronous backend systems, low-latency API architectures, and concurrent data pipelines. Currently architecting secure, zero-egress edge telemetry software frameworks as the Founding Software Engineer at GarageBy Technologies.",
   coreStack: [
     "Python",
     "FastAPI",
