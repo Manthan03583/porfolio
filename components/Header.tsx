@@ -12,7 +12,7 @@ export default function Header(): React.JSX.Element {
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top,rgba(37,99,235,0.16)_0%,rgba(2,6,23,0.92)_55%,rgba(2,6,23,1)_100%)]" />
 
       <motion.div
-        initial={{ opacity: 0, y: 18 }}
+        initial={false}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.55 }}
         className="mx-auto max-w-4xl text-center"

@@ -49,13 +49,13 @@ export default function Work(): React.JSX.Element {
             Engineered Backend Case Studies
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-400">
-            Distributed task routing, non-blocking relational infrastructure, and
-            process-isolated AI pipelines built for deterministic concurrency
-            and automated test verification.
+            Asynchronous relational infrastructure and process-isolated AI
+            document pipelines built with clean schemas, containerization, and
+            automated test coverage.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="mx-auto grid max-w-4xl grid-cols-1 gap-6 md:grid-cols-2">
           {PROJECTS.map((project, index) => (
             <motion.article
               key={project.id}

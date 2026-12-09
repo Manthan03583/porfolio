@@ -75,9 +75,9 @@ export default function Contact(): React.JSX.Element {
             Get in Touch
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-base leading-relaxed text-slate-400">
-            Available for remote backend &amp; systems engineering contracts and
-            full-time technical roles. Send a message below or reach me directly
-            via email.
+            Available for full-time remote backend engineering roles and select
+            technical contracts. Send a message below or reach out directly via
+            email.
           </p>
 
           <div className="mt-5 flex justify-center">

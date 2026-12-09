@@ -15,26 +15,30 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const SITE_DESCRIPTION =
+  "Backend Software Engineer specializing in Python, FastAPI, SQL, PostgreSQL, automated document pipelines, and Dockerized CI/CD workflows.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: `${SITE_CONFIG.name} | ${SITE_CONFIG.role}`,
-  description:
-    "Systems & Backend Software Engineer specialized in high-throughput asynchronous backend systems, low-latency API architectures, and concurrent data pipelines. Founding Software Engineer at GarageBy Technologies.",
+  description: SITE_DESCRIPTION,
   keywords: [
-    "Systems Software Engineer",
     "Backend Software Engineer",
-    "Python FastAPI",
-    "Distributed Systems",
-    "Redis Lua",
-    "Celery",
-    "PostgreSQL Asyncpg",
+    "Python",
+    "FastAPI",
+    "SQL",
+    "PostgreSQL",
+    "Asyncpg",
+    "RAG Pipelines",
+    "LLM APIs",
+    "Docker",
+    "Pytest",
     "Remote Backend Engineer",
   ],
   authors: [{ name: SITE_CONFIG.name, url: SITE_CONFIG.domain }],
   openGraph: {
     title: `${SITE_CONFIG.name} | ${SITE_CONFIG.role}`,
-    description:
-      "High-throughput asynchronous backend systems, non-blocking database infrastructure, and concurrent data pipelines.",
+    description: SITE_DESCRIPTION,
     url: SITE_CONFIG.domain,
     siteName: `${SITE_CONFIG.name} | Engineering Portfolio`,
     locale: "en_US",
@@ -43,8 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: `${SITE_CONFIG.name} | ${SITE_CONFIG.role}`,
-    description:
-      "High-throughput asynchronous backend systems, low-latency API architectures, and concurrent data pipelines.",
+    description: SITE_DESCRIPTION,
   },
 };
 
